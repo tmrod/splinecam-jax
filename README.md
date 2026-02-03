@@ -1,6 +1,6 @@
 # SplineCam in JAX
 
-Implementation of [SplineCam](https://imtiazhumayun.github.io/splinecam/) in [JAX](https://github.com/jax-ml/jax) using the [Equinox](https://docs.kidger.site/equinox/).
+Implementation of [SplineCam](https://imtiazhumayun.github.io/splinecam/) in [JAX](https://github.com/jax-ml/jax) using the [Equinox](https://docs.kidger.site/equinox/) library.
 
 ## Instructions
 
